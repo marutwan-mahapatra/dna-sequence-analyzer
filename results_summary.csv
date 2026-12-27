@@ -1,0 +1,4 @@
+id,length_bp,A,T,G,C,gc_percent,at_percent,duplex_h_bonds,stop_codons,protein_before_stop
+SEQ1_Example_ORF,48,13,11,13,11,50.0,50.0,120,1,MAFGKLVIRYETNLE
+SEQ2_GC_Rich,45,4,4,19,18,82.22,17.78,127,1,MAGPRLGAGWERAP
+SEQ3_AT_Rich,42,19,20,3,0,7.14,92.86,87,1,MNILKKFIENIFI
